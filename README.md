@@ -1,0 +1,45 @@
+# Sensor Fusion Exercises
+
+This workspace implements the exercises in
+[`learning_plan/README.md`](learning_plan/README.md).
+
+## Setup
+
+Create a local environment with Python 3.13 and install the dependencies:
+
+```bash
+python3.13 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+## Week 1
+
+All Week 1 material is grouped in [`week_01/`](week_01/). Run the baseline
+sensor-noise experiment:
+
+```bash
+.venv/bin/python -m week_01.sensor_noise
+```
+
+The program prints measurement metrics and saves a plot to
+`week_01/artifacts/sensor_noise.png`.
+
+Run the tests:
+
+```bash
+.venv/bin/python -m pytest
+```
+
+Use [`week_01/README.md`](week_01/README.md) to record predictions,
+observations, and explanations. The implementation and tests are in the same
+folder:
+
+```text
+week_01/
+├── README.md
+├── __init__.py
+├── sensor_noise.py
+├── test_sensor_noise.py
+└── artifacts/
+    └── sensor_noise.png
+```
