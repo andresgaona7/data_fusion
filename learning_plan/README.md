@@ -99,24 +99,24 @@ Plan for approximately 10 hours each week:
 
 #### Concepts
 
-- [ ] Define state, control input, measurement, process model, and observation
+- [x] Define state, control input, measurement, process model, and observation
       model.
-- [ ] Learn vectors and matrices as representations of robot state.
-- [ ] Understand dead reckoning and accumulated error.
+- [x] Learn vectors and matrices as representations of robot state.
+- [x] Understand dead reckoning and accumulated error.
 
 #### Implementation
 
-- [ ] Estimate position by integrating velocity.
-- [ ] Estimate velocity and position from acceleration.
-- [ ] Compare constant-position and constant-velocity motion models.
-- [ ] Visualize how small sensor errors accumulate over time.
+- [x] Estimate position by integrating velocity.
+- [x] Estimate velocity and position from acceleration.
+- [x] Compare constant-position and constant-velocity motion models.
+- [x] Visualize how small sensor errors accumulate over time.
 
 #### Completion Check
 
-- [ ] Explain why dead reckoning drifts.
-- [ ] Identify which state variables are directly measured and which are
+- [x] Explain why dead reckoning drifts.
+- [x] Identify which state variables are directly measured and which are
       inferred.
-- [ ] Describe what information a motion model contributes.
+- [x] Describe what information a motion model contributes.
 
 ### Week 4: Uncertainty Propagation and Complementary Filtering
 

@@ -55,3 +55,15 @@ fusion of two sensors:
 
 Read and complete [`week_02/README.md`](week_02/README.md). Its generated plots
 are saved under `week_02/artifacts/`.
+
+## Week 3
+
+Week 3 introduces state, motion models, and dead reckoning from velocity and
+acceleration:
+
+```bash
+.venv/bin/python -m week_03.state_estimation
+```
+
+Read and complete [`week_03/README.md`](week_03/README.md). Its generated plots
+are saved under `week_03/artifacts/`.
