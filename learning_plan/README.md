@@ -77,23 +77,23 @@ Plan for approximately 10 hours each week:
 
 #### Concepts
 
-- [ ] Understand Gaussian distributions and measurement uncertainty.
-- [ ] Learn why lower-variance measurements receive more trust.
-- [ ] Distinguish smoothing from sensor fusion.
+- [x] Understand Gaussian distributions and measurement uncertainty.
+- [x] Learn why lower-variance measurements receive more trust.
+- [x] Distinguish smoothing from sensor fusion.
 
 #### Implementation
 
-- [ ] Implement a moving-average filter.
-- [ ] Implement an exponential low-pass filter.
-- [ ] Simulate two position sensors with different noise levels.
-- [ ] Implement variance-weighted measurement fusion.
-- [ ] Compare raw, filtered, and fused estimates.
+- [x] Implement a moving-average filter.
+- [x] Implement an exponential low-pass filter.
+- [x] Simulate two position sensors with different noise levels.
+- [x] Implement variance-weighted measurement fusion.
+- [x] Compare raw, filtered, and fused estimates.
 
 #### Mini Project
 
-- [ ] Fuse two simulated position sensors based on their uncertainty.
-- [ ] Test equal, underestimated, and overestimated sensor variances.
-- [ ] Document the noise-versus-delay tradeoff.
+- [x] Fuse two simulated position sensors based on their uncertainty.
+- [x] Test equal, underestimated, and overestimated sensor variances.
+- [x] Document the noise-versus-delay tradeoff.
 
 ### Week 3: State Estimation and Motion Models
 

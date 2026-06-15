@@ -43,3 +43,15 @@ week_01/
 └── artifacts/
     └── sensor_noise.png
 ```
+
+## Week 2
+
+Week 2 covers moving-average and exponential filtering plus variance-weighted
+fusion of two sensors:
+
+```bash
+.venv/bin/python -m week_02.filtering_and_fusion
+```
+
+Read and complete [`week_02/README.md`](week_02/README.md). Its generated plots
+are saved under `week_02/artifacts/`.
