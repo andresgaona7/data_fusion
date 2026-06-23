@@ -145,22 +145,22 @@ Plan for approximately 10 hours each week:
 
 #### Concepts
 
-- [ ] Understand prediction, innovation, correction, and Kalman gain.
-- [ ] Relate the Kalman gain to process and measurement uncertainty.
-- [ ] Understand the roles of `Q`, `R`, and `P`.
+- [x] Understand prediction, innovation, correction, and Kalman gain.
+- [x] Relate the Kalman gain to process and measurement uncertainty.
+- [x] Understand the roles of `Q`, `R`, and `P`.
 
 #### Implementation
 
-- [ ] Implement a scalar Kalman filter without a filtering library.
-- [ ] Plot prior estimate, measurement, posterior estimate, and uncertainty.
-- [ ] Change `Q`, `R`, and initial `P` independently.
-- [ ] Verify that noisier measurements receive less trust.
+- [x] Implement a scalar Kalman filter without a filtering library.
+- [x] Plot prior estimate, measurement, posterior estimate, and uncertainty.
+- [x] Change `Q`, `R`, and initial `P` independently.
+- [x] Verify that noisier measurements receive less trust.
 
 #### Completion Check
 
-- [ ] Explain every equation in plain language.
-- [ ] Predict the effect of increasing `Q` or `R`.
-- [ ] Explain why a Kalman filter is more than a low-pass filter.
+- [x] Explain every equation in plain language.
+- [x] Predict the effect of increasing `Q` or `R`.
+- [x] Explain why a Kalman filter is more than a low-pass filter.
 
 ### Week 6: Matrix Kalman Filter
 

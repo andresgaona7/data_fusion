@@ -79,3 +79,15 @@ relative velocity and slow absolute position measurements:
 
 Read and complete [`week_04/README.md`](week_04/README.md). Its generated plots
 are saved under `week_04/artifacts/`.
+
+## Week 5
+
+Week 5 implements a scalar Kalman filter with prediction, innovation,
+correction, Kalman gain, and explicit `Q`, `R`, and `P` tuning:
+
+```bash
+.venv/bin/python -m week_05.scalar_kalman
+```
+
+Read and complete [`week_05/README.md`](week_05/README.md). Its generated plots
+are saved under `week_05/artifacts/`.
