@@ -67,3 +67,15 @@ acceleration:
 
 Read and complete [`week_03/README.md`](week_03/README.md). Its generated plots
 are saved under `week_03/artifacts/`.
+
+## Week 4
+
+Week 4 introduces uncertainty propagation and complementary filtering with fast
+relative velocity and slow absolute position measurements:
+
+```bash
+.venv/bin/python -m week_04.complementary_filter
+```
+
+Read and complete [`week_04/README.md`](week_04/README.md). Its generated plots
+are saved under `week_04/artifacts/`.

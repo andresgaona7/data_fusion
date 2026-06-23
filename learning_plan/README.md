@@ -122,24 +122,24 @@ Plan for approximately 10 hours each week:
 
 #### Concepts
 
-- [ ] Understand covariance as uncertainty and correlation.
-- [ ] Learn how uncertainty grows during prediction.
-- [ ] Study fast relative sensors versus slow absolute sensors.
-- [ ] Understand latency, synchronization, and calibration.
+- [x] Understand covariance as uncertainty and correlation.
+- [x] Learn how uncertainty grows during prediction.
+- [x] Study fast relative sensors versus slow absolute sensors.
+- [x] Understand latency, synchronization, and calibration.
 
 #### Implementation
 
-- [ ] Propagate uncertainty through a simple motion model.
-- [ ] Implement a complementary filter.
-- [ ] Combine a fast drifting sensor with a slow absolute sensor.
-- [ ] Simulate sensors operating at different update rates.
-- [ ] Test timestamp offsets and calibration errors.
+- [x] Propagate uncertainty through a simple motion model.
+- [x] Implement a complementary filter.
+- [x] Combine a fast drifting sensor with a slow absolute sensor.
+- [x] Simulate sensors operating at different update rates.
+- [x] Test timestamp offsets and calibration errors.
 
 #### Mini Project
 
-- [ ] Estimate a changing state using fast relative measurements and slow
+- [x] Estimate a changing state using fast relative measurements and slow
       absolute corrections.
-- [ ] Explain how the complementary-filter weight changes behavior.
+- [x] Explain how the complementary-filter weight changes behavior.
 
 ### Week 5: Scalar Kalman Filter
 
