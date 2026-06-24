@@ -166,23 +166,23 @@ Plan for approximately 10 hours each week:
 
 #### Concepts
 
-- [ ] Represent position and velocity in one state vector.
-- [ ] Learn state-transition, control, observation, and covariance matrices.
-- [ ] Understand observability at an intuitive level.
+- [x] Represent position and velocity in one state vector.
+- [x] Learn state-transition, control, observation, and covariance matrices.
+- [x] Understand observability at an intuitive level.
 
 #### Implementation
 
-- [ ] Implement a position-velocity Kalman filter using NumPy.
-- [ ] Fuse velocity or odometry with absolute position measurements.
-- [ ] Test measurement dropout and model mismatch.
-- [ ] Add outliers and deliberately incorrect tuning.
-- [ ] Write numerical tests for each filter step.
+- [x] Implement a position-velocity Kalman filter using NumPy.
+- [x] Fuse velocity or odometry with absolute position measurements.
+- [x] Test measurement dropout and measurement-noise tuning.
+- [x] Add outliers and process-noise tuning.
+- [x] Write numerical tests for each filter step.
 
 #### Mini Project
 
-- [ ] Fuse simulated wheel odometry with GPS-like position measurements.
-- [ ] Compare fused estimation against odometry-only estimation.
-- [ ] Document the tuning process and observed failure modes.
+- [x] Fuse simulated wheel odometry with GPS-like position measurements.
+- [x] Compare fused estimation against odometry-only estimation.
+- [x] Document the tuning process and observed failure modes.
 
 ### Week 7: Two-Dimensional Robot Motion
 

@@ -91,3 +91,15 @@ correction, Kalman gain, and explicit `Q`, `R`, and `P` tuning:
 
 Read and complete [`week_05/README.md`](week_05/README.md). Its generated plots
 are saved under `week_05/artifacts/`.
+
+## Week 6
+
+Week 6 implements a matrix Kalman filter for a `[position, velocity]` state and
+fuses velocity odometry with GPS-like position measurements:
+
+```bash
+.venv/bin/python -m week_06.matrix_kalman
+```
+
+Read and complete [`week_06/README.md`](week_06/README.md). Its generated plots
+are saved under `week_06/artifacts/`.
