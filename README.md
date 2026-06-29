@@ -103,3 +103,15 @@ fuses velocity odometry with GPS-like position measurements:
 
 Read and complete [`week_06/README.md`](week_06/README.md). Its generated plots
 are saved under `week_06/artifacts/`.
+
+## Week 7
+
+Week 7 introduces 2D coordinate frames, angle wrapping, and differential-drive
+robot motion for `[x, y, heading]`:
+
+```bash
+.venv/bin/python -m week_07.robot_motion
+```
+
+Read and complete [`week_07/README.md`](week_07/README.md). Its generated plots
+are saved under `week_07/artifacts/`.
