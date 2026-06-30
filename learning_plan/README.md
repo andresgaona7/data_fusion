@@ -188,22 +188,22 @@ Plan for approximately 10 hours each week:
 
 #### Concepts
 
-- [ ] Learn global, robot, and sensor coordinate frames.
-- [ ] Understand angles, rotation matrices, and angle wrapping.
-- [ ] Study differential-drive robot kinematics.
+- [x] Learn global, robot, and sensor coordinate frames.
+- [x] Understand angles, rotation matrices, and angle wrapping.
+- [x] Study differential-drive robot kinematics.
 
 #### Implementation
 
-- [ ] Simulate a robot state `[x, y, heading]`.
-- [ ] Implement straight and curved differential-drive motion.
-- [ ] Transform points between robot and global frames.
-- [ ] Correctly wrap headings around `-pi` and `pi`.
-- [ ] Plot robot trajectories and orientations.
+- [x] Simulate a robot state `[x, y, heading]`.
+- [x] Implement straight and curved differential-drive motion.
+- [x] Transform points between robot and global frames.
+- [x] Correctly wrap headings around `-pi` and `pi`.
+- [x] Plot robot trajectories and orientations.
 
 #### Completion Check
 
-- [ ] Explain why coordinate-frame mistakes cause fusion failures.
-- [ ] Verify straight-line, circular, and turning-in-place trajectories.
+- [x] Explain why coordinate-frame mistakes cause fusion failures.
+- [x] Verify straight-line, circular, and turning-in-place trajectories.
 
 ### Week 8: Two-Dimensional Sensor Simulation
 

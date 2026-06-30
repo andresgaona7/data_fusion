@@ -115,3 +115,16 @@ robot motion for `[x, y, heading]`:
 
 Read and complete [`week_07/README.md`](week_07/README.md). Its generated plots
 are saved under `week_07/artifacts/`.
+
+## Week 8
+
+Week 8 simulates asynchronous 2D robot sensors: wheel encoders, gyroscope,
+compass, and GPS. Each sensor has its own noise, bias, covariance, and update
+rate:
+
+```bash
+.venv/bin/python -m week_08.sensor_simulation
+```
+
+Read and complete [`week_08/README.md`](week_08/README.md). Its generated plots
+are saved under `week_08/artifacts/`.
