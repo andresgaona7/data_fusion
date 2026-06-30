@@ -141,3 +141,16 @@ and GPS position updates:
 
 Read and complete [`week_09/README.md`](week_09/README.md). Its generated plots
 are saved under `week_09/artifacts/`.
+
+## Week 10
+
+Week 10 implements a multi-sensor Extended Kalman Filter that processes
+asynchronous encoder, gyroscope, compass, and GPS measurements in timestamp
+order:
+
+```bash
+.venv/bin/python -m week_10.multi_sensor_ekf
+```
+
+Read and complete [`week_10/README.md`](week_10/README.md). Its generated plots
+are saved under `week_10/artifacts/`.

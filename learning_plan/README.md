@@ -253,23 +253,23 @@ Plan for approximately 10 hours each week:
 
 #### Concepts
 
-- [ ] Understand sequential updates from different sensors.
-- [ ] Study initialization, covariance tuning, and estimator consistency.
-- [ ] Learn common causes of EKF divergence.
+- [x] Understand sequential updates from different sensors.
+- [x] Study initialization, covariance tuning, and estimator consistency.
+- [x] Learn common causes of EKF divergence.
 
 #### Implementation
 
-- [ ] Fuse wheel odometry, yaw rate, compass heading, and GPS position.
-- [ ] Process measurements at their real simulated timestamps.
-- [ ] Test multiple trajectories and sensor configurations.
-- [ ] Test poor initialization and bad covariance values.
-- [ ] Compare EKF output with dead reckoning and ground truth.
+- [x] Fuse wheel odometry, yaw rate, compass heading, and GPS position.
+- [x] Process measurements at their real simulated timestamps.
+- [x] Test multiple trajectories and sensor configurations.
+- [x] Test poor initialization and bad covariance values.
+- [x] Compare EKF output with dead reckoning and ground truth.
 
 #### Mini Project
 
-- [ ] Localize the robot across straight, circular, and mixed trajectories.
-- [ ] Measure RMSE and maximum error.
-- [ ] Diagnose at least three intentionally introduced failures.
+- [x] Localize the robot across straight, circular, and mixed trajectories.
+- [x] Measure RMSE and maximum error.
+- [x] Diagnose at least three intentionally introduced failures.
 
 ### Week 11: Robust Fusion and Real Data
 
