@@ -153,10 +153,13 @@ Explain:
 - Prediction: The ground-truth path should be straight, while biased encoder
   dead reckoning slowly separates from it.
 - Observation: The path is straight, but encoder-only dead reckoning drifts
-  because both wheel speeds include noise and bias.
+  because both wheel speeds include noise and bias. This run produced 434
+  measurements, with 0.103 m dead-reckoning RMSE and 0.189 m maximum position
+  error.
 - Explanation: Equal wheel speeds create straight motion in the true model.
-  Measurement bias changes the integrated distance, so the estimated endpoint
-  does not exactly match ground truth.
+  Equal bias on both wheels mainly changes the integrated distance, while
+  independent wheel noise can also create small heading errors. The estimated
+  endpoint therefore does not exactly match ground truth.
 
 ### Circular Motion
 
@@ -169,7 +172,9 @@ Explain:
 - Prediction: The robot should follow a curved path, and heading should wrap
   near the `-pi` and `pi` boundary.
 - Observation: The path curves, compass readings follow the wrapped heading,
-  and GPS points scatter around the true path.
+  and GPS points scatter around the true path. This run produced 520
+  measurements, with 0.035 m dead-reckoning RMSE and 0.058 m maximum position
+  error.
 - Explanation: Different left and right wheel speeds create yaw rate. Compass
   and gyro observe orientation differently: compass measures heading, while gyro
   measures turn rate.
@@ -184,6 +189,8 @@ Explain:
 
 - Prediction: Dead-reckoning position error should increase.
 - Observation: The encoder-only path moves farther away from ground truth.
+  Dead-reckoning RMSE increased from 0.061 m in the baseline to 0.298 m, and
+  maximum position error increased from 0.096 m to 0.437 m.
 - Explanation: Bias is systematic, so integrating biased wheel speeds creates a
   persistent position error.
 
@@ -199,9 +206,12 @@ Explain:
 - Prediction: The measurement stream will still be sorted, but the processing
   timestamp can differ from the true measurement time.
 - Observation: Counts and sensor values remain deterministic for the same seed,
-  but timestamps include jitter and latency.
+  but timestamps include jitter and latency. The dead-reckoning RMSE remains
+  0.061 m here because this baseline integrates encoder measurements by
+  `true_time_s`, not by the delayed processing timestamp.
 - Explanation: Timestamp errors are dangerous for fusion because a correct
-  measurement can be applied at the wrong time.
+  measurement can be applied at the wrong estimator time when future filters
+  process the timestamp-ordered stream.
 
 ## Explain What You Learned
 

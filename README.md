@@ -128,3 +128,16 @@ rate:
 
 Read and complete [`week_08/README.md`](week_08/README.md). Its generated plots
 are saved under `week_08/artifacts/`.
+
+## Week 9
+
+Week 9 introduces Extended Kalman Filter foundations: nonlinear 2D robot
+prediction, analytical and numerical Jacobian checks, covariance propagation,
+and GPS position updates:
+
+```bash
+.venv/bin/python -m week_09.ekf_foundations
+```
+
+Read and complete [`week_09/README.md`](week_09/README.md). Its generated plots
+are saved under `week_09/artifacts/`.
