@@ -167,3 +167,15 @@ measurements, and corrupted GPS outliers:
 
 Read and complete [`week_11/README.md`](week_11/README.md). Its generated plots
 are saved under `week_11/artifacts/`.
+
+## Week 12
+
+Week 12 combines the asynchronous simulator, multi-sensor EKF, robust gating,
+dropout handling, metrics, and visualization into a final sensor fusion system:
+
+```bash
+.venv/bin/python -m week_12.final_sensor_fusion_system
+```
+
+Read and complete [`week_12/README.md`](week_12/README.md). Its generated plots
+are saved under `week_12/artifacts/`.

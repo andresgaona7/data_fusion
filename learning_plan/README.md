@@ -299,17 +299,17 @@ Plan for approximately 10 hours each week:
 
 Build an end-to-end application that:
 
-- [ ] Generates or loads timestamped sensor measurements.
-- [ ] Processes sensors operating at different rates.
-- [ ] Estimates robot position, velocity, and heading.
-- [ ] Rejects unreasonable measurements.
-- [ ] Handles temporary sensor dropout.
-- [ ] Reports RMSE, maximum error, residuals, and runtime.
-- [ ] Visualizes ground truth, raw measurements, estimates, errors, and
+- [x] Generates or loads timestamped sensor measurements.
+- [x] Processes sensors operating at different rates.
+- [x] Estimates robot position, velocity, and heading.
+- [x] Rejects unreasonable measurements.
+- [x] Handles temporary sensor dropout.
+- [x] Reports RMSE, maximum error, residuals, and runtime.
+- [x] Visualizes ground truth, raw measurements, estimates, errors, and
       uncertainty.
-- [ ] Includes automated tests for core models and estimator behavior.
-- [ ] Documents all assumptions and tuning parameters.
-- [ ] Explains when the estimator works and when it should not be used.
+- [x] Includes automated tests for core models and estimator behavior.
+- [x] Documents all assumptions and tuning parameters.
+- [x] Explains when the estimator works and when it should not be used.
 
 ## Suggested Code Structure
 
