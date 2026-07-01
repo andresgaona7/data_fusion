@@ -1,5 +1,9 @@
 # 12-Week Sensor Fusion Learning Plan
 
+**Status:** Complete. The 12-week implementation now includes weekly notes,
+runnable Python modules, automated tests, and final-project integration across
+`week_01/` through `week_12/`.
+
 ## Goal
 
 Build a practical medium-to-high-level understanding of sensor fusion for
@@ -7,15 +11,15 @@ mobile robots using Python and simulation.
 
 By the end of this plan, you should be able to:
 
-- [ ] Explain what sensor fusion is, why it is useful, and when to use it.
-- [ ] Characterize sensor noise, bias, drift, uncertainty, and update rate.
-- [ ] Select sensors based on their strengths and failure modes.
-- [ ] Choose between simple filtering, a complementary filter, a Kalman filter,
+- [x] Explain what sensor fusion is, why it is useful, and when to use it.
+- [x] Characterize sensor noise, bias, drift, uncertainty, and update rate.
+- [x] Select sensors based on their strengths and failure modes.
+- [x] Choose between simple filtering, a complementary filter, a Kalman filter,
       and an Extended Kalman Filter.
-- [ ] Implement and tune Kalman and Extended Kalman Filters.
-- [ ] Diagnose drift, divergence, timing errors, outliers, and inconsistent
+- [x] Implement and tune Kalman and Extended Kalman Filters.
+- [x] Diagnose drift, divergence, timing errors, outliers, and inconsistent
       uncertainty.
-- [ ] Explain each model, matrix, assumption, and tuning choice in your own
+- [x] Explain each model, matrix, assumption, and tuning choice in your own
       words.
 
 ## Learning Method
@@ -32,21 +36,21 @@ Use this cycle for every topic:
 Avoid treating a successful plot as proof of understanding. Each experiment
 must answer:
 
-- [ ] What problem does this method solve?
-- [ ] Why does it work?
-- [ ] What assumptions does it make?
-- [ ] When should it be used?
-- [ ] How does it fail?
-- [ ] What method could be used instead?
+- [x] What problem does this method solve?
+- [x] Why does it work?
+- [x] What assumptions does it make?
+- [x] When should it be used?
+- [x] How does it fail?
+- [x] What method could be used instead?
 
 ## Weekly Schedule
 
 Plan for approximately 10 hours each week:
 
-- [ ] 2 hours: theory and mathematics
-- [ ] 4 hours: guided implementation
-- [ ] 2 hours: experiments and failure analysis
-- [ ] 2 hours: project work, testing, and written explanations
+- [x] 2 hours: theory and mathematics
+- [x] 4 hours: guided implementation
+- [x] 2 hours: experiments and failure analysis
+- [x] 2 hours: project work, testing, and written explanations
 
 ## Learning Stages
 
@@ -209,45 +213,45 @@ Plan for approximately 10 hours each week:
 
 #### Concepts
 
-- [ ] Understand encoder, gyroscope, compass, and GPS measurement models.
-- [ ] Study asynchronous event-driven sensor processing.
-- [ ] Learn the difference between sensor rate, latency, and timestamp error.
+- [x] Understand encoder, gyroscope, compass, and GPS measurement models.
+- [x] Study asynchronous event-driven sensor processing.
+- [x] Learn the difference between sensor rate, latency, and timestamp error.
 
 #### Implementation
 
-- [ ] Simulate wheel encoders.
-- [ ] Simulate gyroscope yaw-rate measurements.
-- [ ] Simulate compass heading and GPS position.
-- [ ] Give each sensor independent noise, bias, and update rate.
-- [ ] Create a timestamp-ordered measurement stream.
+- [x] Simulate wheel encoders.
+- [x] Simulate gyroscope yaw-rate measurements.
+- [x] Simulate compass heading and GPS position.
+- [x] Give each sensor independent noise, bias, and update rate.
+- [x] Create a timestamp-ordered measurement stream.
 
 #### Mini Project
 
-- [ ] Build a complete 2D robot and sensor simulator.
-- [ ] Compare ground truth, dead reckoning, and raw sensor measurements.
-- [ ] Confirm deterministic results with a fixed random seed.
+- [x] Build a complete 2D robot and sensor simulator.
+- [x] Compare ground truth, dead reckoning, and raw sensor measurements.
+- [x] Confirm deterministic results with a fixed random seed.
 
 ### Week 9: Extended Kalman Filter Foundations
 
 #### Concepts
 
-- [ ] Understand why nonlinear models require a different approach.
-- [ ] Learn derivatives and Jacobians through numerical examples.
-- [ ] Understand local linearization and its limitations.
+- [x] Understand why nonlinear models require a different approach.
+- [x] Learn derivatives and Jacobians through numerical examples.
+- [x] Understand local linearization and its limitations.
 
 #### Implementation
 
-- [ ] Compute simple Jacobians by hand and in code.
-- [ ] Compare analytical Jacobians with numerical finite differences.
-- [ ] Implement the EKF prediction step for `[x, y, heading]`.
-- [ ] Add GPS position updates.
-- [ ] Plot state uncertainty over the trajectory.
+- [x] Compute simple Jacobians by hand and in code.
+- [x] Compare analytical Jacobians with numerical finite differences.
+- [x] Implement the EKF prediction step for `[x, y, heading]`.
+- [x] Add GPS position updates.
+- [x] Plot state uncertainty over the trajectory.
 
 #### Completion Check
 
-- [ ] Explain where linearization occurs.
-- [ ] Explain why a correct Jacobian is essential.
-- [ ] Identify cases where linearization may be inaccurate.
+- [x] Explain where linearization occurs.
+- [x] Explain why a correct Jacobian is essential.
+- [x] Identify cases where linearization may be inaccurate.
 
 ### Week 10: Multi-Sensor Extended Kalman Filter
 
@@ -335,19 +339,19 @@ Create each weekly directory only when that week begins.
 
 Use a consistent measurement representation containing:
 
-- [ ] Timestamp
-- [ ] Sensor type
-- [ ] Measured value
-- [ ] Measurement covariance
+- [x] Timestamp
+- [x] Sensor type
+- [x] Measured value
+- [x] Measurement covariance
 
 Every experiment should:
 
-- [ ] Use a fixed random seed.
-- [ ] Preserve ground truth for evaluation.
-- [ ] Plot measurements and estimates.
-- [ ] Plot estimation error.
-- [ ] Plot or report estimator uncertainty.
-- [ ] Include at least one deliberate failure case.
+- [x] Use a fixed random seed.
+- [x] Preserve ground truth for evaluation.
+- [x] Plot measurements and estimates.
+- [x] Plot estimation error.
+- [x] Plot or report estimator uncertainty.
+- [x] Include at least one deliberate failure case.
 
 ## Tools
 
@@ -364,55 +368,55 @@ corresponding method from scratch.
 
 ### Weekly Implementations: 40%
 
-- [ ] Code runs from a clean environment.
-- [ ] Mathematical operations are implemented correctly.
-- [ ] Plots clearly show measurements, estimates, and errors.
-- [ ] Important behavior is covered by tests.
+- [x] Code runs from a clean environment.
+- [x] Mathematical operations are implemented correctly.
+- [x] Plots clearly show measurements, estimates, and errors.
+- [x] Important behavior is covered by tests.
 
 ### Experiments and Failure Analysis: 25%
 
-- [ ] Predictions are recorded before experiments.
-- [ ] Parameters are varied systematically.
-- [ ] Failure cases are intentionally reproduced.
-- [ ] Conclusions explain causes rather than only outcomes.
+- [x] Predictions are recorded before experiments.
+- [x] Parameters are varied systematically.
+- [x] Failure cases are intentionally reproduced.
+- [x] Conclusions explain causes rather than only outcomes.
 
 ### Milestone Projects: 15%
 
-- [ ] Components are combined into a complete workflow.
-- [ ] Results are compared against ground truth and a baseline.
-- [ ] Design and tuning choices are justified.
+- [x] Components are combined into a complete workflow.
+- [x] Results are compared against ground truth and a baseline.
+- [x] Design and tuning choices are justified.
 
 ### Final Project: 20%
 
-- [ ] The complete asynchronous fusion pipeline works.
-- [ ] Accuracy and runtime are measured.
-- [ ] Outliers and dropouts are handled.
-- [ ] Assumptions, limitations, and use cases are documented.
+- [x] The complete asynchronous fusion pipeline works.
+- [x] Accuracy and runtime are measured.
+- [x] Outliers and dropouts are handled.
+- [x] Assumptions, limitations, and use cases are documented.
 
 ## Final Self-Assessment
 
 The plan is complete when you can answer these questions without relying on
 memorized definitions:
 
-- [ ] Why combine these particular sensors?
-- [ ] Which parts of the state are observable?
-- [ ] What information does the motion model add?
-- [ ] What do `Q`, `R`, and `P` mean physically?
-- [ ] How do sensor rates and timestamps affect the estimate?
-- [ ] How can residuals reveal a problem?
-- [ ] Why did the estimator diverge?
-- [ ] When is a complementary filter sufficient?
-- [ ] When is a standard Kalman filter sufficient?
-- [ ] When is an EKF appropriate?
-- [ ] When should a different estimator, such as a UKF or particle filter, be
+- [x] Why combine these particular sensors?
+- [x] Which parts of the state are observable?
+- [x] What information does the motion model add?
+- [x] What do `Q`, `R`, and `P` mean physically?
+- [x] How do sensor rates and timestamps affect the estimate?
+- [x] How can residuals reveal a problem?
+- [x] Why did the estimator diverge?
+- [x] When is a complementary filter sufficient?
+- [x] When is a standard Kalman filter sufficient?
+- [x] When is an EKF appropriate?
+- [x] When should a different estimator, such as a UKF or particle filter, be
       considered?
 
 ## Assumptions
 
-- [ ] Start with basic algebra and introduce mathematics when needed.
-- [ ] Use Python and simulation before hardware or ROS 2.
-- [ ] Target practical understanding rather than research-level derivations.
-- [ ] Implement core algorithms before relying on filtering libraries.
-- [ ] Maintain approximately 10 hours of deliberate work per week.
-- [ ] Complete the curriculum in 12 weeks, adjusting individual weeks when a
+- [x] Start with basic algebra and introduce mathematics when needed.
+- [x] Use Python and simulation before hardware or ROS 2.
+- [x] Target practical understanding rather than research-level derivations.
+- [x] Implement core algorithms before relying on filtering libraries.
+- [x] Maintain approximately 10 hours of deliberate work per week.
+- [x] Complete the curriculum in 12 weeks, adjusting individual weeks when a
       concept requires more practice.
