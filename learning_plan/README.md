@@ -337,6 +337,20 @@ data_fusion/
 Keep each week's notes, implementations, tests, and generated outputs together.
 Create each weekly directory only when that week begins.
 
+## Optional Extension: Week 13 ROS Integration
+
+Week 13 extends the completed 12-week plan with a documentation-only lesson on
+deploying the EKF ideas through ROS `robot_localization`.
+
+- [x] Map the custom EKF concepts to `robot_localization` parameters.
+- [x] Design a local `odom` EKF and global `map` EKF pipeline.
+- [x] Add sample `ekf_node` and `navsat_transform_node` configuration files.
+- [x] Add a sample ROS 2 launch file.
+- [x] Explain the sensor topics, TF frames, covariances, and debugging order.
+
+This extension is intentionally not executed in this repository because ROS is
+not installed in the current environment.
+
 Use a consistent measurement representation containing:
 
 - [x] Timestamp

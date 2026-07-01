@@ -1,0 +1,23 @@
+navsat_transform_node:
+  ros__parameters:
+    frequency: 30.0
+    delay: 0.0
+
+    magnetic_declination_radians: 0.0
+    yaw_offset: 0.0
+    zero_altitude: true
+
+    broadcast_utm_transform: true
+    broadcast_utm_transform_as_parent_frame: false
+
+    publish_filtered_gps: true
+    use_odometry_yaw: false
+    wait_for_datum: false
+
+    # Expected inputs:
+    # /gps/fix             sensor_msgs/NavSatFix
+    # /imu/data            sensor_msgs/Imu
+    # /odometry/filtered   nav_msgs/Odometry from ekf_odom_node
+    #
+    # Expected output:
+    # /odometry/gps        nav_msgs/Odometry for ekf_map_node

@@ -179,3 +179,24 @@ dropout handling, metrics, and visualization into a final sensor fusion system:
 
 Read and complete [`week_12/README.md`](week_12/README.md). Its generated plots
 are saved under `week_12/artifacts/`.
+
+## Week 13
+
+Week 13 is an optional documentation-only ROS integration lesson. It explains
+how the custom EKF pipeline maps to the `robot_localization` package, including
+local and global EKF nodes, GPS conversion with `navsat_transform_node`, sample
+ROS 2 YAML configs, and a sample launch file:
+
+```text
+week_13/
+├── README.md
+├── config/
+│   ├── ekf_map.yaml
+│   ├── ekf_odom.yaml
+│   └── navsat_transform.yaml
+└── launch/
+    └── robot_localization_pipeline.launch.py
+```
+
+Read [`week_13/README.md`](week_13/README.md) to understand the intended
+pipeline. No ROS commands are run in this repository.
