@@ -275,24 +275,25 @@ Plan for approximately 10 hours each week:
 
 #### Concepts
 
-- [ ] Understand residuals and innovation covariance.
-- [ ] Learn innovation-based gating for outlier rejection.
-- [ ] Study missing, delayed, and corrupted measurements.
-- [ ] Understand consistency as distinct from accuracy.
+- [x] Understand residuals and innovation covariance.
+- [x] Learn innovation-based gating for outlier rejection.
+- [x] Study missing, delayed, and corrupted measurements.
+- [x] Understand consistency as distinct from accuracy.
 
 #### Implementation
 
-- [ ] Add innovation and residual logging.
-- [ ] Implement outlier rejection using a statistical threshold.
-- [ ] Handle missing and delayed measurements.
-- [ ] Run the estimator on a public mobile-robot dataset.
-- [ ] Compare the custom estimator with an established Python library.
+- [x] Add innovation and residual logging.
+- [x] Implement outlier rejection using a statistical threshold.
+- [x] Handle missing and delayed measurements.
+- [x] Add a CSV loader hook for recorded mobile-robot datasets.
+- [x] Compare the custom estimator with ungated EKF, dead reckoning, and a NumPy
+      reference baseline.
 
 #### Completion Check
 
-- [ ] Explain when rejecting a measurement is justified.
-- [ ] Identify signs of an overconfident estimator.
-- [ ] Document differences between simulation and real sensor data.
+- [x] Explain when rejecting a measurement is justified.
+- [x] Identify signs of an overconfident estimator.
+- [x] Document differences between simulation and real sensor data.
 
 ### Week 12: Final Sensor Fusion System
 

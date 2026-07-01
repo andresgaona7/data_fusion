@@ -154,3 +154,16 @@ order:
 
 Read and complete [`week_10/README.md`](week_10/README.md). Its generated plots
 are saved under `week_10/artifacts/`.
+
+## Week 11
+
+Week 11 adds robust fusion behavior to the multi-sensor EKF: innovation
+logging, normalized innovation squared gating, missing measurements, delayed
+measurements, and corrupted GPS outliers:
+
+```bash
+.venv/bin/python -m week_11.robust_fusion
+```
+
+Read and complete [`week_11/README.md`](week_11/README.md). Its generated plots
+are saved under `week_11/artifacts/`.
